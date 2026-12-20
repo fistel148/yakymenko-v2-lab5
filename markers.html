@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Що означають позначки на мапі гри The Witcher 3">
+  <meta name="author" content="Якименко Даніл">
+  <title>Позначки – Мапа Відьмака 3</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Перейти до вмісту</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="42" height="42">
+        <span>Мапа Відьмака 3</span>
+      </a>
+      <button id="menu-btn" class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Меню</button>
+      <nav aria-label="Головне меню">
+        <ul id="menu" class="menu">
+          <li><a href="index.html">Мапа</a></li>
+          <li><a href="regions.html">Регіони</a></li>
+          <li><a href="markers.html" aria-current="page">Позначки</a></li>
+          <li><a href="route.html">Маршрут</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content" class="wrap">
+    <h1>Позначки на мапі</h1>
+    <p class="lead">Карта у грі заповнена значками. Натисніть на позначку, щоб дізнатися, що вона означає
+      і що на вас чекає.</p>
+
+    <div class="faq">
+      <details class="box" open>
+        <summary>Знак питання</summary>
+        <p>Непрослідковане місце. Після відвідування знак замінюється на конкретну позначку: табір,
+          гніздо, скарб тощо. Знаки питання з&rsquo;являються на карті після того, як Геральт дізнався про
+          них від мешканців або з дошки оголошень.</p>
+      </details>
+      <details class="box">
+        <summary>Дороговказ</summary>
+        <p>Точка швидкого переміщення. Щоб користуватися дороговказом, до нього потрібно один раз дійти.
+          Переміщатися можна тільки між дороговказами одного регіону.</p>
+      </details>
+      <details class="box">
+        <summary>Місце сили</summary>
+        <p>Камінь, пов&rsquo;язаний з одним із відьмацьких знаків. Перше відвідування дає очко навичок,
+          тому ці місця варто шукати в усіх регіонах.</p>
+      </details>
+      <details class="box">
+        <summary>Гніздо чудовиськ</summary>
+        <p>Лігво кількох чудовиськ. Щоб знищити гніздо, потрібно перемогти мешканців і кинути в нього бомбу
+          (наприклад, &laquo;Танцюючу зірку&raquo; або &laquo;Петард&raquo;).</p>
+      </details>
+      <details class="box">
+        <summary>Табір бандитів і покинуте поселення</summary>
+        <p>Розбійники або чудовиська, що захопили село. Після звільнення поселення туди повертаються
+          мешканці, а на карті з&rsquo;являються нові торговці.</p>
+      </details>
+      <details class="box">
+        <summary>Схованка контрабандистів і скарб</summary>
+        <p>Сундук з грошима і матеріалами. На Скелліге більшість схованок під водою або біля уламків
+          кораблів, тому на них зручно плисти човном.</p>
+      </details>
+    </div>
+
+    <section class="box">
+      <h2>Таблиця кольорів позначок</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>Що означає колір значка на карті</caption>
+          <thead>
+            <tr><th scope="col">Колір</th><th scope="col">Значення</th><th scope="col">Приклад</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Білий</th><td>Місце ще не завершене</td><td>Табір бандитів, де ще є вороги</td></tr>
+            <tr><th scope="row">Сірий</th><td>Місце вже очищене</td><td>Знищене гніздо чудовиськ</td></tr>
+            <tr><th scope="row">Жовтий</th><td>Активне сюжетне завдання</td><td>Ромб поточного завдання</td></tr>
+            <tr><th scope="row">Червоний</th><td>Небезпека вище вашого рівня</td><td>Рівень ворогів у підказці</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; 2026 Якименко Даніл, група КІУКІу-25-1. Неофіційний фан-сайт, створений у навчальних цілях.
+        Код сайту поширюється за ліцензією MIT.</p>
+      <p>The Witcher&reg; 3: Wild Hunt &copy; CD PROJEKT S.A. Скріншоти гри взято з офіційної сторінки гри в Steam
+        і використано відповідно до правил фан-контенту CD PROJEKT RED. Сайт не пов&rsquo;язаний з CD PROJEKT RED.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

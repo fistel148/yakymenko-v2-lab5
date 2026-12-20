@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Рекомендований порядок проходження регіонів The Witcher 3 з відміткою прогресу">
+  <meta name="author" content="Якименко Даніл">
+  <title>Маршрут – Мапа Відьмака 3</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Перейти до вмісту</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="42" height="42">
+        <span>Мапа Відьмака 3</span>
+      </a>
+      <button id="menu-btn" class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Меню</button>
+      <nav aria-label="Головне меню">
+        <ul id="menu" class="menu">
+          <li><a href="index.html">Мапа</a></li>
+          <li><a href="regions.html">Регіони</a></li>
+          <li><a href="markers.html">Позначки</a></li>
+          <li><a href="route.html" aria-current="page">Маршрут</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content" class="wrap">
+    <h1>Рекомендований маршрут</h1>
+    <p class="lead">Порядок досліджень, з яким вороги будуть приблизно вашого рівня. Відмічайте пройдені
+      регіони &ndash; прогрес збережеться у браузері.</p>
+
+    <ol class="route" id="route">
+      <li class="box step">
+        <label><input type="checkbox" data-step="1"> <strong>Каер Морхен (пролог)</strong></label>
+        <p>Навчання бою і знакам. Рівень 1.</p>
+      </li>
+      <li class="box step">
+        <label><input type="checkbox" data-step="2"> <strong>Білий Сад</strong></label>
+        <p>Дослідіть усі знаки питання і виконайте контракт на грифона. Рівні 1&ndash;3.</p>
+      </li>
+      <li class="box step">
+        <label><input type="checkbox" data-step="3"> <strong>Велен</strong></label>
+        <p>Почніть із півдня регіону, поступово рухаючись до Воронячого Гнізда. Рівні 4&ndash;12.</p>
+      </li>
+      <li class="box step">
+        <label><input type="checkbox" data-step="4"> <strong>Новіград і Оксенфурт</strong></label>
+        <p>Завдання в місті та на околицях, далі північ Велену. Рівні 10&ndash;25.</p>
+      </li>
+      <li class="box step">
+        <label><input type="checkbox" data-step="5"> <strong>Острови Скелліге</strong></label>
+        <p>Спочатку головний острів Ард Скелліге, потім менші острови. Рівні 17&ndash;30.</p>
+      </li>
+      <li class="box step">
+        <label><input type="checkbox" data-step="6"> <strong>Каер Морхен (битва)</strong></label>
+        <p>Сюжетна битва в фортеці відьмаків. Рівень 25 і вище.</p>
+      </li>
+      <li class="box step">
+        <label><input type="checkbox" data-step="7"> <strong>&laquo;Кам&rsquo;яні серця&raquo;</strong></label>
+        <p>Доповнення на старій мапі Новіграда і Велену. Рівень 30 і вище.</p>
+      </li>
+      <li class="box step">
+        <label><input type="checkbox" data-step="8"> <strong>Туссент</strong></label>
+        <p>Окрема мапа доповнення &laquo;Кров і вино&raquo;. Рівень 34 і вище.</p>
+      </li>
+    </ol>
+    <p id="progress" class="count" aria-live="polite">Пройдено: 0 з 8</p>
+    <p><button id="reset" class="btn" type="button">Скинути прогрес</button></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; 2026 Якименко Даніл, група КІУКІу-25-1. Неофіційний фан-сайт, створений у навчальних цілях.
+        Код сайту поширюється за ліцензією MIT.</p>
+      <p>The Witcher&reg; 3: Wild Hunt &copy; CD PROJEKT S.A. Скріншоти гри взято з офіційної сторінки гри в Steam
+        і використано відповідно до правил фан-контенту CD PROJEKT RED. Сайт не пов&rsquo;язаний з CD PROJEKT RED.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+  <script src="route.js"></script>
+</body>
+</html>

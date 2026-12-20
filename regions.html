@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Регіони світу гри The Witcher 3 з рекомендованими рівнями, фільтром і сортуванням">
+  <meta name="author" content="Якименко Даніл">
+  <title>Регіони – Мапа Відьмака 3</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Перейти до вмісту</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="42" height="42">
+        <span>Мапа Відьмака 3</span>
+      </a>
+      <button id="menu-btn" class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Меню</button>
+      <nav aria-label="Головне меню">
+        <ul id="menu" class="menu">
+          <li><a href="index.html">Мапа</a></li>
+          <li><a href="regions.html" aria-current="page">Регіони</a></li>
+          <li><a href="markers.html">Позначки</a></li>
+          <li><a href="route.html">Маршрут</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content" class="wrap">
+    <h1>Регіони світу</h1>
+    <p class="lead">Світ гри складається з кількох окремих карт, між якими Геральт подорожує за сюжетом
+      або через дороговказ на кордоні. Відфільтруйте регіони і відсортуйте їх за рекомендованим рівнем.</p>
+
+    <form id="filter" class="box filter">
+      <p>
+        <label for="dlc">Показати</label>
+        <select id="dlc">
+          <option value="all">усі регіони</option>
+          <option value="base">лише основна гра</option>
+          <option value="dlc">лише доповнення</option>
+        </select>
+      </p>
+      <p>
+        <label for="sort">Сортувати</label>
+        <select id="sort">
+          <option value="map">як на схемі</option>
+          <option value="level">за рівнем</option>
+          <option value="name">за назвою</option>
+        </select>
+      </p>
+    </form>
+    <p id="count" class="count" aria-live="polite">Показано регіонів: 7 з 7</p>
+
+    <div class="cards" id="regions">
+        <article class="card region-card" id="white-orchard" data-dlc="base" data-level="1">
+          <img src="images/white-orchard.jpg" alt="Білий Сад: селище, поле пшениці і гори на обрії" width="800" height="450" loading="lazy">
+          <h2>Білий Сад</h2>
+          <p class="tags"><span class="tag">Основна гра</span> <span class="tag">Рівні 1–3</span></p>
+          <p><strong>Невелике село на півдні Темерії, де починається гра.</strong></p>
+          <p>Тут Геральт шукає сліди Єнніфер, знайомиться з картою, дороговказами і першими знаками питання. Регіон невеликий, тому його зручно повністю дослідити ще до переходу у Велен.</p>
+        </article>
+        <article class="card region-card" id="velen" data-dlc="base" data-level="4">
+          <img src="images/velen.jpg" alt="Велен: похмура рівнина після війни і вершник на стежці" width="800" height="450" loading="lazy">
+          <h2>Велен (Нічия земля)</h2>
+          <p class="tags"><span class="tag">Основна гра</span> <span class="tag">Рівні 4–20</span></p>
+          <p><strong>Спустошений війною край боліт, хуторів і покинутих сіл.</strong></p>
+          <p>Найбільший регіон материка. Тут розташовані Вороняче Гніздо Кривавого Барона, Кривоухі болота та безліч таборів бандитів і гнізд чудовиськ. Більшість знаків питання у Велені – схованки контрабандистів на узбережжі.</p>
+        </article>
+        <article class="card region-card" id="novigrad" data-dlc="base" data-level="10">
+          <img src="images/novigrad.jpg" alt="Новіград: міська брама, вузька вулиця і вартові" width="800" height="450" loading="lazy">
+          <h2>Новіград</h2>
+          <p class="tags"><span class="tag">Основна гра</span> <span class="tag">Рівні 10–25</span></p>
+          <p><strong>Найбільше вільне місто Півночі зі своїми бандами і храмами.</strong></p>
+          <p>Місто ділиться на кілька кварталів, а навколо лежать села, пагорби й острівці. У Новіграді найбільше торговців, ковалів і дощок оголошень, тож тут зручно брати замовлення на чудовиськ.</p>
+        </article>
+        <article class="card region-card" id="oxenfurt" data-dlc="base" data-level="10">
+          <img src="images/oxenfurt.jpg" alt="Оксенфурт: дерев&rsquo;яний міст і будинки університетського міста" width="800" height="450" loading="lazy">
+          <h2>Оксенфурт</h2>
+          <p class="tags"><span class="tag">Основна гра</span> <span class="tag">Рівні 10–25</span></p>
+          <p><strong>Університетське місто на річці Понтар поруч із Новіградом.</strong></p>
+          <p>Невелике місто з академією, корчмами та мостами. Через Оксенфурт проходить сюжет доповнення «Кам&rsquo;яні серця», а його околиці на карті позначені як частина регіону «Новіград і Велен».</p>
+        </article>
+        <article class="card region-card" id="skellige" data-dlc="base" data-level="17">
+          <img src="images/skellige.jpg" alt="Скелліге: човен з вітрилом біля скелястого острова" width="800" height="450" loading="lazy">
+          <h2>Острови Скелліге</h2>
+          <p class="tags"><span class="tag">Основна гра</span> <span class="tag">Рівні 17–30</span></p>
+          <p><strong>Холодний архіпелаг, де пересуваються переважно човном.</strong></p>
+          <p>Острови з&rsquo;єднані морем, тому тут знадобиться човен. На воді багато знаків питання з уламками кораблів і схованками, а на суші – гірські стежки, місця сили і печери.</p>
+        </article>
+        <article class="card region-card" id="kaer-morhen" data-dlc="base" data-level="1">
+          <img src="images/kaer-morhen.jpg" alt="Каер Морхен: стара фортеця відьмаків серед гір" width="800" height="450" loading="lazy">
+          <h2>Каер Морхен</h2>
+          <p class="tags"><span class="tag">Основна гра</span> <span class="tag">Рівні 1 і 25+</span></p>
+          <p><strong>Стара фортеця відьмаків у горах Синіх скель.</strong></p>
+          <p>Тут проходить пролог і одна з головних битв сюжету. Регіон невеликий і майже без знаків питання, зате саме тут можна знайти частини спорядження Школи Вовка.</p>
+        </article>
+        <article class="card region-card" id="toussaint" data-dlc="dlc" data-level="34">
+          <img src="images/toussaint.jpg" alt="Туссент: виноградники, соняшники і долина з замком" width="800" height="450" loading="lazy">
+          <h2>Туссент</h2>
+          <p class="tags"><span class="tag">Доповнення</span> <span class="tag">Рівні 34+</span></p>
+          <p><strong>Сонячне князівство виноградників з доповнення «Кров і вино».</strong></p>
+          <p>Окрема велика карта з власними дороговказами, винокурнями та лицарськими турнірами. Тут Геральт отримує власний маєток Корво Б&rsquo;янко, який можна поступово покращувати.</p>
+        </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; 2026 Якименко Даніл, група КІУКІу-25-1. Неофіційний фан-сайт, створений у навчальних цілях.
+        Код сайту поширюється за ліцензією MIT.</p>
+      <p>The Witcher&reg; 3: Wild Hunt &copy; CD PROJEKT S.A. Скріншоти гри взято з офіційної сторінки гри в Steam
+        і використано відповідно до правил фан-контенту CD PROJEKT RED. Сайт не пов&rsquo;язаний з CD PROJEKT RED.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+  <script src="regions.js"></script>
+</body>
+</html>

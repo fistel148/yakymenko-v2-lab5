@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Довідник кімнатних рослин для початківців: каталог, догляд і вирішення проблем">
+  <meta name="description" content="Неофіційний путівник мапою гри The Witcher 3: регіони, позначки та маршрут">
   <meta name="author" content="Якименко Даніл">
-  <title>Головна – Зелене підвіконня</title>
+  <title>Мапа – Мапа Відьмака 3</title>
   <link rel="icon" href="images/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -14,16 +14,16 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="index.html">
-        <img src="images/logo.svg" alt="" width="44" height="44">
-        <span>Зелене підвіконня</span>
+        <img src="images/logo.svg" alt="" width="42" height="42">
+        <span>Мапа Відьмака 3</span>
       </a>
       <button id="menu-btn" class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Меню</button>
       <nav aria-label="Головне меню">
         <ul id="menu" class="menu">
-          <li><a href="index.html" aria-current="page">Головна</a></li>
-          <li><a href="plants.html">Каталог рослин</a></li>
-          <li><a href="care.html">Догляд</a></li>
-          <li><a href="problems.html">Проблеми</a></li>
+          <li><a href="index.html" aria-current="page">Мапа</a></li>
+          <li><a href="regions.html">Регіони</a></li>
+          <li><a href="markers.html">Позначки</a></li>
+          <li><a href="route.html">Маршрут</a></li>
         </ul>
       </nav>
     </div>
@@ -31,61 +31,93 @@
 
   <main id="content" class="wrap">
     <section class="hero">
+      <img src="images/hero.jpg" alt="Пейзаж Півночі на заході сонця: пагорби, ліс і гори" width="1200" height="675">
       <div class="hero-text">
-        <h1>Довідник кімнатних рослин для початківців</h1>
-        <p>Хочете оживити кімнату в гуртожитку чи квартиру, але боїтеся, що квіти засохнуть?
-          Тут зібрано рослини, які прощають помилки, і прості правила догляду за ними.</p>
-        <p><a class="btn" href="plants.html">Підібрати рослину</a></p>
+        <h1>Путівник мапою &laquo;Відьмака 3&raquo;</h1>
+        <p>Від маленького Білого Саду до сонячного Туссента: які регіони є у грі, що означають позначки
+          на карті і в якому порядку їх краще досліджувати.</p>
+        <p><a class="btn" href="regions.html">Усі регіони</a></p>
       </div>
-      <img src="images/monstera.jpg" alt="Велика монстера з розрізаним листям" width="600" height="450">
     </section>
 
-    <section aria-labelledby="sections-title">
-      <h2 id="sections-title">Що є на сайті</h2>
+    <section class="map-section" aria-labelledby="map-title">
+      <h2 id="map-title">Інтерактивна схема світу</h2>
+      <p class="lead">Натисніть на регіон схеми (або виберіть його клавішею Tab і натисніть Enter), щоб
+        побачити короткий опис. Схему намальовано спрощено, відстані та форми не відповідають грі.</p>
+      <div class="map-layout">
+        <svg class="world-map" viewBox="0 0 620 600" role="group" aria-label="Схема регіонів світу гри">
+          <rect class="sea" x="0" y="0" width="620" height="600"/>
+          <path class="land" d="M170 40 L610 20 L610 600 L230 600 L200 420 L150 330 L190 180z"/>
+          <path class="river" d="M250 180 C320 170 380 180 470 200"/>
+        <g class="region" id="map-white-orchard" data-region="white-orchard" tabindex="0" role="button" aria-label="Білий Сад">
+          <path d="M420 380 l60 -10 30 40 -40 35 -55 -15z"/>
+          <text x="460" y="455" text-anchor="middle">Білий Сад</text>
+        </g>
+        <g class="region" id="map-velen" data-region="velen" tabindex="0" role="button" aria-label="Велен">
+          <path d="M220 200 l120 -10 90 50 -10 90 -110 30 -100 -40z"/>
+          <text x="325" y="290" text-anchor="middle">Велен</text>
+        </g>
+        <g class="region" id="map-novigrad" data-region="novigrad" tabindex="0" role="button" aria-label="Новіград">
+          <path d="M250 110 l80 -25 60 30 -10 55 -70 15 -60 -25z"/>
+          <text x="315" y="100" text-anchor="middle">Новіград</text>
+        </g>
+        <g class="region" id="map-oxenfurt" data-region="oxenfurt" tabindex="0" role="button" aria-label="Оксенфурт">
+          <path d="M400 160 l55 -10 30 35 -35 30 -50 -10z"/>
+          <text x="440" y="225" text-anchor="middle">Оксенфурт</text>
+        </g>
+        <g class="region" id="map-skellige" data-region="skellige" tabindex="0" role="button" aria-label="Острови Скелліге">
+          <path d="M40 90 l40 -20 30 25 -20 35 -45 5z M70 170 l35 -10 20 30 -30 25 -30 -15z M20 230 l30 -5 10 25 -30 10z"/>
+          <text x="75" y="270" text-anchor="middle">Острови Скелліге</text>
+        </g>
+        <g class="region" id="map-kaer-morhen" data-region="kaer-morhen" tabindex="0" role="button" aria-label="Каер Морхен">
+          <path d="M500 40 l60 -10 40 40 -20 50 -60 10 -30 -40z"/>
+          <text x="535" y="140" text-anchor="middle">Каер Морхен</text>
+        </g>
+        <g class="region" id="map-toussaint" data-region="toussaint" tabindex="0" role="button" aria-label="Туссент">
+          <path d="M300 460 l110 -15 60 45 -40 50 -120 10 -40 -50z"/>
+          <text x="390" y="545" text-anchor="middle">Туссент</text>
+        </g>
+        </svg>
+        <aside class="map-info box" id="map-info" aria-live="polite">
+          <h3 id="info-title">Оберіть регіон</h3>
+          <p id="info-level" class="level"></p>
+          <p id="info-text">На схемі позначено сім місць: острови Скелліге на заході, Каер Морхен у горах на
+            сході, Новіград і Оксенфурт на півночі, Велен у центрі, Білий Сад і Туссент на півдні.</p>
+          <p><a id="info-link" class="btn" href="regions.html">Детальніше про регіони</a></p>
+        </aside>
+      </div>
+    </section>
+
+    <section aria-labelledby="facts-title">
+      <h2 id="facts-title">Коротко про світ гри</h2>
       <div class="cards">
         <article class="card">
-          <img src="images/zamioculcas.jpg" alt="Заміокулькас з глянцевим листям" width="600" height="450" loading="lazy">
-          <h3><a href="plants.html">Каталог рослин</a></h3>
-          <p>Шість невибагливих рослин з фільтром за освітленням і складністю догляду.</p>
+          <h3>7 регіонів</h3>
+          <p>Шість регіонів основної гри і Туссент з доповнення &laquo;Кров і вино&raquo;.</p>
         </article>
         <article class="card">
-          <img src="images/ficus.jpg" alt="Листя фікуса каучуконосного" width="600" height="450" loading="lazy">
-          <h3><a href="care.html">Догляд</a></h3>
-          <p>Як поливати, де ставити горщик і коли пересаджувати рослини протягом року.</p>
+          <h3>Сотні позначок</h3>
+          <p>Знаки питання, місця сили, скарби і табори &ndash; що вони означають, пояснено на сторінці
+            <a href="markers.html">&laquo;Позначки&raquo;</a>.</p>
         </article>
         <article class="card">
-          <img src="images/spathiphyllum.jpg" alt="Біла квітка спатифілуму" width="600" height="450" loading="lazy">
-          <h3><a href="problems.html">Проблеми</a></h3>
-          <p>Жовтіє листя чи сохнуть кінчики? Знайдіть причину і спосіб виправити.</p>
+          <h3>Рівні 1&ndash;34+</h3>
+          <p>Регіони відрізняються складністю. Рекомендований порядок наведено на сторінці
+            <a href="route.html">&laquo;Маршрут&raquo;</a>.</p>
         </article>
       </div>
     </section>
-
-    <div class="two-cols">
-      <section class="box">
-        <h2>Три правила новачка</h2>
-        <ol>
-          <li><strong>Менше води краще, ніж більше.</strong> Більшість рослин гине від перелиття, а не від посухи.</li>
-          <li><strong>Горщик з дренажним отвором.</strong> Зайва вода має витікати в піддон.</li>
-          <li><strong>Світло важливіше за добрива.</strong> Спершу знайдіть рослині правильне місце.</li>
-        </ol>
-      </section>
-      <aside class="box note">
-        <h2>Порада</h2>
-        <p>Перед поливом занурте палець у ґрунт на 2&ndash;3 см. Якщо він сухий &ndash; час поливати,
-          якщо вологий &ndash; зачекайте ще кілька днів.</p>
-      </aside>
-    </div>
   </main>
 
   <footer class="site-footer">
     <div class="wrap">
-      <p>&copy; 2026 Якименко Даніл, група КІУКІу-25-1. Код сайту поширюється за ліцензією MIT.</p>
-      <p>Фото рослин: Wikimedia Commons (автори Mokkie, B.navez, JJ Harrison, WeFt та інші), ліцензія
-        <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.uk">CC BY-SA 3.0</a>.
-        Повний перелік джерел наведено у файлі README.md репозиторію.</p>
+      <p>&copy; 2026 Якименко Даніл, група КІУКІу-25-1. Неофіційний фан-сайт, створений у навчальних цілях.
+        Код сайту поширюється за ліцензією MIT.</p>
+      <p>The Witcher&reg; 3: Wild Hunt &copy; CD PROJEKT S.A. Скріншоти гри взято з офіційної сторінки гри в Steam
+        і використано відповідно до правил фан-контенту CD PROJEKT RED. Сайт не пов&rsquo;язаний з CD PROJEKT RED.</p>
     </div>
   </footer>
   <script src="script.js"></script>
+  <script src="map.js"></script>
 </body>
 </html>

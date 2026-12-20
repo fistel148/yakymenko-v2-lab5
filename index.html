@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Довідник кімнатних рослин для початківців: каталог, догляд і вирішення проблем">
+  <meta name="author" content="Якименко Даніл">
+  <title>Головна – Зелене підвіконня</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Перейти до вмісту</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="44" height="44">
+        <span>Зелене підвіконня</span>
+      </a>
+      <button id="menu-btn" class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Меню</button>
+      <nav aria-label="Головне меню">
+        <ul id="menu" class="menu">
+          <li><a href="index.html" aria-current="page">Головна</a></li>
+          <li><a href="plants.html">Каталог рослин</a></li>
+          <li><a href="care.html">Догляд</a></li>
+          <li><a href="problems.html">Проблеми</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content" class="wrap">
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Довідник кімнатних рослин для початківців</h1>
+        <p>Хочете оживити кімнату в гуртожитку чи квартиру, але боїтеся, що квіти засохнуть?
+          Тут зібрано рослини, які прощають помилки, і прості правила догляду за ними.</p>
+        <p><a class="btn" href="plants.html">Підібрати рослину</a></p>
+      </div>
+      <img src="images/monstera.jpg" alt="Велика монстера з розрізаним листям" width="600" height="450">
+    </section>
+
+    <section aria-labelledby="sections-title">
+      <h2 id="sections-title">Що є на сайті</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="images/zamioculcas.jpg" alt="Заміокулькас з глянцевим листям" width="600" height="450" loading="lazy">
+          <h3><a href="plants.html">Каталог рослин</a></h3>
+          <p>Шість невибагливих рослин з фільтром за освітленням і складністю догляду.</p>
+        </article>
+        <article class="card">
+          <img src="images/ficus.jpg" alt="Листя фікуса каучуконосного" width="600" height="450" loading="lazy">
+          <h3><a href="care.html">Догляд</a></h3>
+          <p>Як поливати, де ставити горщик і коли пересаджувати рослини протягом року.</p>
+        </article>
+        <article class="card">
+          <img src="images/spathiphyllum.jpg" alt="Біла квітка спатифілуму" width="600" height="450" loading="lazy">
+          <h3><a href="problems.html">Проблеми</a></h3>
+          <p>Жовтіє листя чи сохнуть кінчики? Знайдіть причину і спосіб виправити.</p>
+        </article>
+      </div>
+    </section>
+
+    <div class="two-cols">
+      <section class="box">
+        <h2>Три правила новачка</h2>
+        <ol>
+          <li><strong>Менше води краще, ніж більше.</strong> Більшість рослин гине від перелиття, а не від посухи.</li>
+          <li><strong>Горщик з дренажним отвором.</strong> Зайва вода має витікати в піддон.</li>
+          <li><strong>Світло важливіше за добрива.</strong> Спершу знайдіть рослині правильне місце.</li>
+        </ol>
+      </section>
+      <aside class="box note">
+        <h2>Порада</h2>
+        <p>Перед поливом занурте палець у ґрунт на 2&ndash;3 см. Якщо він сухий &ndash; час поливати,
+          якщо вологий &ndash; зачекайте ще кілька днів.</p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; 2026 Якименко Даніл, група КІУКІу-25-1. Код сайту поширюється за ліцензією MIT.</p>
+      <p>Фото рослин: Wikimedia Commons (автори Mokkie, B.navez, JJ Harrison, WeFt та інші), ліцензія
+        <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.uk">CC BY-SA 3.0</a>.
+        Повний перелік джерел наведено у файлі README.md репозиторію.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

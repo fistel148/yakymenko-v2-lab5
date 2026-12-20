@@ -186,52 +186,17 @@ h1, h2, h3 { color: var(--gold-light); line-height: 1.25; }
   border-radius: 12px;
 }
 
-/* Інтерактивна схема */
-.map-layout {
-  display: grid;
-  grid-template-columns: 3fr 2fr;
-  gap: 20px;
-  align-items: start;
-}
+/* Картки-прев'ю регіонів на головній */
+.preview h3 { margin: 10px 0 4px; }
 
-.world-map {
-  width: 100%;
-  height: auto;
-  border: 1px solid var(--border);
-  border-radius: 8px;
-}
+.preview h3 a { text-decoration: none; }
 
-.sea { fill: #1d2a33; }
+.preview h3 a:hover,
+.preview h3 a:focus { text-decoration: underline; }
 
-.land { fill: #3a3226; stroke: #5a4b37; stroke-width: 2; }
+.preview img { transition: opacity 0.2s; }
 
-.river { fill: none; stroke: #2f5468; stroke-width: 6; }
-
-.region path {
-  fill: #6b5a40;
-  stroke: var(--gold);
-  stroke-width: 2;
-  cursor: pointer;
-  transition: fill 0.2s;
-}
-
-.region text {
-  fill: var(--text);
-  font-size: 16px;
-  font-weight: bold;
-  pointer-events: none;
-}
-
-.region:hover path,
-.region:focus path { fill: #8a734f; }
-
-.region:focus { outline: none; }
-
-.region:focus path { stroke: #ffffff; stroke-width: 3; }
-
-.region.active path { fill: var(--red); }
-
-.map-info .level { color: var(--gold); font-weight: bold; }
+.preview a:hover img { opacity: 0.85; }
 
 /* Фільтр регіонів */
 .filter {
@@ -309,7 +274,6 @@ tbody tr:nth-child(even) { background-color: var(--panel-2); }
 /* Планшети: 600–900px */
 @media (max-width: 900px) {
   .cards { grid-template-columns: repeat(2, 1fr); }
-  .map-layout { grid-template-columns: 1fr; }
   .hero-text { position: static; max-width: none; background: var(--panel); }
 }
 

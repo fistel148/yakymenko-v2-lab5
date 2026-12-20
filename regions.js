@@ -4,7 +4,7 @@ const sortSelect = document.getElementById("sort");
 const list = document.getElementById("regions");
 const countText = document.getElementById("count");
 const cards = Array.from(document.querySelectorAll(".region-card"));
-const mapOrder = cards.slice(); // початковий порядок, як на схемі
+const mapOrder = cards.slice(); // початковий порядок карток
 
 function update() {
   const dlc = dlcSelect.value;
